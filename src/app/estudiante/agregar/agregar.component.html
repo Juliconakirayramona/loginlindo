@@ -1,13 +1,24 @@
 <div class="form-container">
   <h2>Agregar Estudiante</h2>
   <form (ngSubmit)="agregar()">
+    <label for="id">Id:</label>
+    <input
+      type="text"
+      id="id"
+      name="id"
+      [(ngModel)]="Id"
+      required
+    />
+
     <label for="nombre">Nombre:</label>
     <input
       type="text"
+      id="nombre"
       name="nombre"
       [(ngModel)]="nombre"
       required
     />
-    <button style="background-color: #28a745; color: white; padding: 3px 5px; border-radius: 6px;" type="submit">Agregar</button>
+
+    <button class="btn-agregar" type="submit">Agregar</button>
   </form>
 </div>

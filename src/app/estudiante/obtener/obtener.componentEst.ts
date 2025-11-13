@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { ServicioEstudiante} from '../../servicios/Estudiante.Servicio'
+import { ServicioEstudiante} from '../../servicios/ServicioEstudiante'
 import { CommonModule } from '@angular/common';
 
 
@@ -8,7 +8,7 @@ import { CommonModule } from '@angular/common';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './obtener.component.html',
-  styles: ``
+  styleUrls: ['./obtenerstyle.css'],
 })
 export class ObtenerComponentEst implements OnInit{
   estudiantes: any[] = []
@@ -16,7 +16,7 @@ export class ObtenerComponentEst implements OnInit{
   constructor (private estudiantesr :ServicioEstudiante ){}
 
   ngOnInit(): void {
-    this.estudiantesr.ObtenerEst().subscribe({
+    this.estudiantesr.ObtenerEstudiantes().subscribe({
       next : (res) => {
         console.log("Estudiantes: ", res)
         this.estudiantes = res;

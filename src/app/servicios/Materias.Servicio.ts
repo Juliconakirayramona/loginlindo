@@ -20,4 +20,11 @@ export class ServicioMaterias{
         return this.http.get(`${this.url}/api/materia/obtenerM`)
     }
     
+    EliminarMateria (Id : number) : Observable <any>  {
+        return this.http.delete( `${this.url}/api/materia/${Id}`)
+    }
+
+    BuscarMateria (Id: number) : Observable <any> {
+        return this.http.get (`${this.url}/api/materia/obtener/${Id}`)
+    }
 }

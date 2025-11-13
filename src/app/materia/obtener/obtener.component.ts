@@ -7,7 +7,7 @@ import {ServicioMaterias} from '../../servicios/Materias.Servicio'
   standalone: true,
   imports: [CommonModule],
   templateUrl: './obtener.component.html',
-  styles: ``
+  styleUrls: ['./obtenerstyles.css'],
 })
 export class ObtenerComponentM implements OnInit{
   materias : any [] = [];

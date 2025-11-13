@@ -1,0 +1,14 @@
+<div class="form-container">
+  <h2>Eliminar Estudiante</h2>
+  <form (ngSubmit)="EliminarEstudiante(Id)">
+    <label for="id">Id:</label>
+    <input
+      type="text"
+      id="id"
+      name="Id"
+      [(ngModel)]="Id"
+      required
+    />
+    <button type="submit" class="btn-agregar">Eliminar</button>
+  </form>
+</div>

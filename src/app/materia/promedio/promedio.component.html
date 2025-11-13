@@ -5,7 +5,7 @@
     <select
       type="number"
       name="estuid"
-      [(ngModel)]="estuid"
+      [(ngModel)]="EstudianteId"
       required
     >
     <option [ngValue]="null" disabled selected>-- Selecciona --</option>
@@ -13,7 +13,7 @@
       {{ estudiante.id }}
     </option>
     </select>
-<button type="submit">Consultar</button>
+<button type="submit" class="btn-agregar">Consultar</button>
   </form>
   <div *ngIf="promedios !== null">
 </div>

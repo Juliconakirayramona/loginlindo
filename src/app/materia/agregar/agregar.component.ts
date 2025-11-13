@@ -9,9 +9,10 @@ import {ToastService} from '../../servicios/Toast.Servicio'
   standalone: true,
   imports: [FormsModule, CommonModule],
   templateUrl: './agregar.component.html',
-  styles: ``
+  styleUrls: ['./agregarstyles.css'],
 })
 export class AgregarComponentM {
+  Id = ''
   Nombre : string = '';
   Nota = '';
  EstudianteId= '';
@@ -21,8 +22,9 @@ export class AgregarComponentM {
     constructor(
       private servicioM: ServicioMaterias,
       public toast : ToastService){}
-  AgregarMateria (){
+    AgregarMateria (){
     const nuevaM = {
+      Id : this.Id,
       nombre : this.Nombre,
       nota : this.Nota,
       EstudianteId : this.EstudianteId

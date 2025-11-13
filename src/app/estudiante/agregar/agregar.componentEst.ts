@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import {ServicioEstudiante} from '../../servicios/Estudiante.Servicio'
+import {ServicioEstudiante} from '../../servicios/ServicioEstudiante'
 import { FormsModule } from '@angular/forms'; 
 import { CommonModule } from '@angular/common';
 import {ToastService} from '../../servicios/Toast.Servicio'
@@ -9,28 +9,28 @@ import {ToastService} from '../../servicios/Toast.Servicio'
   standalone: true,
   imports: [FormsModule, CommonModule],
   templateUrl: './agregar.component.html',
-  styles: ``
+  styleUrls: ['./agregarstyles.css'],
 })
 
 export class AgregarComponentEst {
+Id = ''
 nombre : string = '';
 toastVisible: boolean = false;
 
   constructor(
-    private servicioest: ServicioEstudiante,
-    public toast : ToastService){}
+    private servicioest: ServicioEstudiante,){}
 
   agregar(){
       const nuevoest = {
+        Id :this.Id,
         nombre : this.nombre
       }
     
-    this.servicioest.AgregarEst(nuevoest).subscribe({
+    this.servicioest.AgregarEstudiante(nuevoest).subscribe({
       
       next : (res) =>   {
           console.log("Estudiante agregado", res)
           this.toastVisible = true;
-          this.toast.mostrar(`Estudiante Agregado`, 'success');
       }
       ,
       error: err => console.log("No se pudo agregar el estudiante", err)

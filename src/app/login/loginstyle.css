@@ -1,0 +1,63 @@
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px 40px;
+  background-color: #f9fafb; /* fondo muy claro, casi blanco */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #1f2937; /* gris oscuro */
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container input {
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1.8px solid #d1d5db; /* gris claro */
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #3b82f6; /* azul fresco */
+  box-shadow: 0 0 6px #3b82f6aa;
+}
+
+.login-container button {
+  background-color: #3b82f6; /* azul */
+  color: white;
+  padding: 12px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #2563eb; /* azul más oscuro */
+}
+
+/* Mensaje de error o texto debajo */
+.login-container p {
+  color: #ef4444; /* rojo para errores */
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  text-align: center;
+}

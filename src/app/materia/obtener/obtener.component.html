@@ -1,6 +1,9 @@
 <h2>Lista de materias</h2>
 <ul>
   <li *ngFor="let materia of materias">
-    {{ materia.id }} - {{materia.nombre}} - {{materia.nota}} - {{materia.estudianteId}}
+    <p><strong>Id:</strong> {{ materia.id }}</p>
+    <p><strong>Nombre:</strong> {{ materia.nombre }}</p>
+    <p><strong>Nota:</strong> {{ materia.nota }}</p>
+    <p><strong>EstudianteId:</strong> {{ materia.estudianteId }}</p>
   </li>
 </ul>

@@ -1,0 +1,17 @@
+ <button class="help-btn" (click)="toggleHelp()">
+      <i class="fas fa-question-circle"></i> 
+    </button>
+
+    <div class="overlay" *ngIf="showHelp">
+      <div class="help-modal">
+        <h2>Centro de ayuda</h2>
+        <p>Bienvenido al sistema de materias. Aquí tienes algunos consejos:</p>
+        <ul>
+          <li>📘 En <b>Dashboard</b> verás el resumen general.</li>
+          <li>👩‍🎓 En <b>Estudiantes</b> puedes gestionar alumnos.</li>
+          <li>📚 En <b>Materias</b> administras las asignaturas.</li>
+          <li>📊 En <b>Promedio</b> puedes consultar estadísticas.</li>
+        </ul>
+        <button class="close-btn" (click)="toggleHelp()">Cerrar</button>
+      </div>
+    </div>
